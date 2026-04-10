@@ -1,0 +1,32 @@
+ERROR:root:near "INER": syntax error
+ERROR:root:module 'inquirer' has no attribute 'select'
+ERROR:root:could not convert string to float: 'oi'
+ERROR:root:name 'inpu' is not defined
+ERROR:root:no such table: viaturas
+ERROR:root:name 'cliente' is not defined
+ERROR:root:near "INER": syntax error
+ERROR:root:near "INER": syntax error
+ERROR:root:database is locked
+ERROR:root:database is locked
+ERROR:root:database is locked
+ERROR:root:database is locked
+ERROR:root:database is locked
+ERROR:root:cannot access local variable 'data_fim' where it is not associated with a value
+ERROR:root:UNIQUE constraint failed: clientes.NIF
+ERROR:root:name 'pergunt' is not defined
+ERROR:root:could not convert string to float: 'ss'
+ERROR:root:UNIQUE constraint failed: clientes.NIF
+ERROR:root:UNIQUE constraint failed: clientes.NIF
+ERROR:root:UNIQUE constraint failed: clientes.NIF
+ERROR:root:cannot access local variable 'viaturas' where it is not associated with a value
+ERROR:root:cannot access local variable 'viaturas' where it is not associated with a value
+ERROR:root:cannot access local variable 'viaturas' where it is not associated with a value
+ERROR:root:cannot access local variable 'viaturas' where it is not associated with a value
+ERROR:root:cannot access local variable 'valor_diaria' where it is not associated with a value
+ERROR:root:near "FROM": syntax error
+ERROR:root:near ")": syntax error
+ERROR:root:Incorrect number of bindings supplied. The current statement uses 3, and there are 0 supplied.
+ERROR:root:Incorrect number of bindings supplied. The current statement uses 3, and there are 2 supplied.
+ERROR:root:Incorrect number of bindings supplied. The current statement uses 3, and there are 2 supplied.
+ERROR:root:near ")": syntax error
+ERROR:root:Incorrect number of bindings supplied. The current statement uses 3, and there are 2 supplied.
